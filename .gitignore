@@ -1,0 +1,24 @@
+# STM32CubeIDE build artifacts
+TTT_Controller/Debug/
+TTT_Controller/Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Eclipse/CubeIDE metadata
+.metadata/
+.settings/
+*.launch
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
